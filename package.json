@@ -1,0 +1,6 @@
+{
+  "name": "claude-image-classifier",
+  "scripts": {
+    "start": "npx serve . -p ${PORT:-3000}"
+  }
+}
