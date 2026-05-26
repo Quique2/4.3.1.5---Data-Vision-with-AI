@@ -1,5 +1,5 @@
 [deploy]
-startCommand = "npx serve . -p $PORT"
+startCommand = "npm start"
 
 [build]
 builder = "nixpacks"
